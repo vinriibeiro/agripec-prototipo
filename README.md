@@ -1,6 +1,6 @@
 # Agripec Consultoria
 
-[**Abrir demonstração no navegador**](https://vinriibeiro.github.io/agripec-prototipo/)
+[**Ver apresentação**](https://vinriibeiro.github.io/agripec-prototipo/apresentacao/) · [Baixar PDF](https://vinriibeiro.github.io/agripec-prototipo/apresentacao/Agripec.pdf) · [**Abrir demonstração no navegador**](https://vinriibeiro.github.io/agripec-prototipo/)
 
 Protótipo navegável para explorar a gestão de processos, a triagem de documentos e o atendimento da Agripec. Use o dock vertical à esquerda e selecione **Perfis** para alternar entre Diretoria, Coordenador, Equipe, Cliente e Site público.
 

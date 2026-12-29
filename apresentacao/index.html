@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Plataforma Agripec · Apresentação</title>
+  <meta name="description" content="Conheça o protótipo da Agripec Consultoria em dez slides, do envio de documentos à gestão da carteira.">
+  <link rel="icon" href="../assets/favicon.png">
+  <link rel="stylesheet" href="slides.css">
+  <script src="slides.js" defer></script>
+</head>
+<body class="dark">
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="next" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="open" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="save" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+    <symbol id="full" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></symbol>
+    <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+    <symbol id="zoom" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m16 16 5 5M7 10h6M10 7v6"/></symbol>
+  </svg>
+  <header>
+    <a class="brand" href="#capa" aria-label="Agripec Consultoria, voltar à capa"><img src="../assets/logo-agripec.png" alt=""><span>Agripec<small>Consultoria</small></span></a>
+    <nav aria-label="Recursos">
+      <a href="Agripec.pdf" download aria-label="Baixar apresentação em PDF"><svg><use href="#save"/></svg>PDF</a>
+      <button id="fullscreen" aria-label="Tela cheia" title="Tela cheia"><svg><use href="#full"/></svg></button>
+      <a class="outline" href="../" target="_blank" rel="noopener">Abrir protótipo <svg><use href="#open"/></svg></a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="capa" class="dark active split" data-label="Plataforma Agripec">
+      <div>
+        <p class="eyebrow">Demonstração do protótipo</p>
+        <h1>Plataforma<br><em>Agripec</em></h1>
+        <p class="lead">Acompanhe um pedido de crédito, do envio dos documentos à análise da carteira pela diretoria.</p>
+        <button class="primary" id="start">Iniciar apresentação <svg><use href="#next"/></svg></button>
+      </div>
+      <button class="preview cover" aria-label="Ampliar visão geral"><img src="telas/painel.png" alt="Painel da Agripec com indicadores, fila de triagem e processos em alerta."></button>
+    </section>
+
+    <section id="operacao" class="wide" data-label="Escritórios e serviços">
+      <div>
+        <p class="eyebrow">Visão geral da operação</p>
+        <h2>Uma carteira em três escritórios</h2>
+        <p class="lead">A diretoria acompanha 12 processos na demonstração. O filtro por escritório mostra onde estão as pendências.</p>
+        <div class="offices">
+          <div><strong>06</strong><div>Goianésia <small>GO · Sede</small></div></div>
+          <div><strong>03</strong><div>Minaçu <small>GO</small></div></div>
+          <div><strong>03</strong><div>Paraíso do Tocantins <small>TO</small></div></div>
+        </div>
+        <p class="note">A carteira reúne seis setores de atendimento, incluindo as quatro linhas de crédito (fundiário, rural, empresarial e habitacional), a consultoria ambiental e o programa Cerrado em Pé.</p>
+        <a class="visit" href="../?tela=inicio">Filtrar a carteira</a>
+      </div>
+    </section>
+
+    <section id="cliente" class="split" data-label="Área do cliente">
+      <div>
+        <p class="eyebrow">Área do cliente</p>
+        <h2>O que falta para João avançar?</h2>
+        <p class="lead">João, cliente fictício de Crédito Fundiário em Goianésia, acessa o portal com um código por e-mail. A equipe já conferiu 8 dos 16 itens do checklist.</p>
+        <p class="note">O portal indica quem fornece cada documento. João envia o extrato do CNIS e uma foto da matrícula do imóvel.</p>
+        <a class="visit" href="../?tela=cliente">Abrir o portal de João</a>
+      </div>
+      <button class="preview" aria-label="Ampliar checklist do cliente"><img src="telas/cliente.png" alt="Checklist do cliente com 50% dos documentos conferidos e oito pendências."></button>
+    </section>
+
+    <section id="triagem" class="split reverse" data-label="Triagem de documentos">
+      <div>
+        <p class="eyebrow">Gestão de documentos</p>
+        <h2>Da pasta de entrada ao dossiê</h2>
+        <p class="lead">Os envios chegam à pasta 06. A equipe confere o extrato, revisa o nome sugerido e copia o arquivo para a pasta 01, de documentos pessoais.</p>
+        <p class="note">O original permanece na entrada. Ao confirmar a cópia, a equipe atualiza o checklist de João.</p>
+        <div class="change"><strong>8</strong><svg><use href="#next"/></svg><strong>9</strong> de 16 itens conferidos</div>
+        <a class="visit" href="../?tela=triagem">Simular a conferência</a>
+      </div>
+      <button class="preview" aria-label="Ampliar janela de triagem"><img src="telas/triagem.png" alt="Conferência do extrato de João, com destino, nome oficial e item do checklist."></button>
+    </section>
+
+    <section id="atendimento" class="split" data-label="Central de atendimento">
+      <div>
+        <p class="eyebrow">Central de atendimento</p>
+        <h2>Camila recebe a conversa completa</h2>
+        <p class="lead">João quer saber se o vendedor pode emitir uma certidão pela internet. Ele pede para falar com Camila, da equipe de Crédito Fundiário.</p>
+        <p class="note">Na simulação, a assistente de IA transfere a conversa com o histórico. Camila consulta o dossiê, registra uma nota interna e responde a João.</p>
+        <a class="visit" href="../?tela=central">Ver a conversa</a>
+      </div>
+      <button class="preview" aria-label="Ampliar conversa"><img src="telas/central.png" alt="Conversa com João, resumo da IA e opções de assumir o atendimento e abrir o dossiê."></button>
+    </section>
+
+    <section id="rotinas" class="wide dark" data-label="Automações">
+      <div>
+        <p class="eyebrow">Automações previstas</p>
+        <h2>Três rotinas para acompanhar as entregas</h2>
+        <div class="timeline">
+          <div><span>01</span><h3>No cadastro</h3><p>O sistema cria o dossiê com seis subpastas e prepara o checklist do serviço escolhido.</p></div>
+          <div><span>02</span><h3>A cada envio</h3><p>Um novo arquivo na pasta 06 gera um aviso para a equipe e atualiza a data da última entrega.</p></div>
+          <div><span>03</span><h3>Segunda, às 8h</h3><p>O lembrete semanal lista os documentos que ainda faltam para cada cliente com pendências.</p></div>
+        </div>
+        <a class="visit" href="../?tela=automacoes">Testar os fluxos simulados</a>
+      </div>
+    </section>
+
+    <section id="processos" class="split" data-label="Acompanhamento de processos">
+      <div>
+        <p class="eyebrow">Acompanhamento</p>
+        <h2>Quem precisa de um retorno hoje?</h2>
+        <p class="lead">O quadro organiza os processos em sete etapas, da espera por documentos ao arquivamento. Os cartões mostram as pendências e destacam os atrasos.</p>
+        <p class="note">Na base de exemplo, três processos aguardam documentos há mais de 15 dias. O filtro de atrasos abre essa lista para a equipe.</p>
+        <a class="visit" href="../?tela=acompanhamento">Explorar o quadro</a>
+      </div>
+      <button class="preview" aria-label="Ampliar quadro de processos"><img src="telas/processos.png" alt="Primeiras três etapas do quadro, com destaques para processos parados há 21 e 20 dias."></button>
+    </section>
+
+    <section id="gestao" class="split reverse" data-label="Indicadores e Power BI">
+      <div>
+        <p class="eyebrow">Gestão e Power BI</p>
+        <h2>Em que etapa se concentra a carteira?</h2>
+        <p class="lead">Quatro dos doze processos ainda aguardam documentos. A diretoria pode filtrar por escritório ou setor antes de definir quem fará os próximos contatos.</p>
+        <p class="note">O gráfico usa dados fictícios. A tela também permite incorporar um relatório do Power BI por URL.</p>
+        <a class="visit" href="../?tela=powerbi">Consultar os indicadores</a>
+      </div>
+      <button class="preview" aria-label="Ampliar gráfico da carteira"><img src="telas/indicadores.png" alt="Dos doze processos, quatro aguardam documentos, dois estão em análise, dois em elaboração e há um em cada etapa restante."></button>
+    </section>
+
+    <section id="acessos" class="split" data-label="Acessos e auditoria">
+      <div>
+        <p class="eyebrow">Permissões e LGPD</p>
+        <h2>Quem pode acessar cada documento?</h2>
+        <p class="lead">A equipe classifica documentos nos setores autorizados. A coordenação do setor e a diretoria podem compartilhar arquivos e limpar a pasta de entrada.</p>
+        <p class="note">A demonstração simula o registro das ações, a revisão de dez itens de segurança e o bloqueio emergencial de links.</p>
+        <a class="visit" href="../?tela=seguranca">Examinar a auditoria</a>
+      </div>
+      <button class="preview" aria-label="Ampliar registro de auditoria"><img src="telas/seguranca.png" alt="Eventos de demonstração no registro de auditoria, incluindo transferência de conversa e recebimento de arquivo."></button>
+    </section>
+
+    <section id="piloto" class="dark split" data-label="Roteiro para o piloto">
+      <div>
+        <p class="eyebrow">Piloto proposto · Goiás</p>
+        <h2>Teste o fluxo de Crédito Fundiário</h2>
+        <p class="lead">Use o menu <strong>Perfis</strong> no dock vertical para acompanhar o mesmo processo do ponto de vista do cliente e da equipe.</p>
+        <a class="primary" href="../?tela=cliente" target="_blank" rel="noopener">Começar como cliente <svg><use href="#open"/></svg></a>
+      </div>
+      <div class="steps">
+        <div><span>01</span><p><b>Cliente</b>Simule o envio de um documento pelo checklist de João.</p></div>
+        <div><span>02</span><p><b>Coordenador</b>Abra a triagem e confira o arquivo recebido em Goianésia.</p></div>
+        <div><span>03</span><p><b>Diretoria</b>Confira o dossiê e revise a lista de processos parados.</p></div>
+        <small>Use apenas dados fictícios. Recarregar o protótipo reinicia a simulação.</small>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <button id="contents" aria-label="Abrir índice"><svg><use href="#grid"/></svg><span>Índice</span></button>
+    <div id="progress" aria-label="Ir para o slide"></div>
+    <output id="counter" aria-live="polite"></output>
+    <button class="arrow" id="back" aria-label="Slide anterior"><svg><use href="#next"/></svg></button>
+    <button class="arrow" id="forward" aria-label="Próximo slide"><svg><use href="#next"/></svg></button>
+  </footer>
+  <dialog id="index" aria-label="Índice da apresentação">
+    <div class="dialog-header"><h3>Índice</h3><button aria-label="Fechar índice"><svg><use href="#close"/></svg></button></div>
+    <nav aria-label="Slides"></nav>
+  </dialog>
+  <dialog id="viewer" aria-label="Tela ampliada">
+    <div class="dialog-header"><h3></h3><button aria-label="Fechar imagem"><svg><use href="#close"/></svg></button></div>
+    <img alt="">
+  </dialog>
+</body>
+</html>

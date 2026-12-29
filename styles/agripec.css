@@ -747,3 +747,4 @@ input[type=checkbox] { accent-color: var(--brand); }
   font-weight: 550;
   padding: 5px 8px;
 }
+.demo-notice a { display: inline-block; margin-inline: 8px; font-weight: 650; text-underline-offset: 3px; }

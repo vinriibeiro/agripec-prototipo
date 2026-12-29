@@ -921,6 +921,15 @@
     }
   });
 
+  // Os links da apresentação abrem somente telas de demonstração já disponíveis.
+  const tela = new URLSearchParams(location.search).get("tela");
+  if (tela === "cliente" || tela === "site") S.trocarPerfil(tela);
+  else if (menuPermitido().some(item => item.id === tela)) S.state.pagina = tela;
+  else if (tela === "triagem") {
+    const envio = S.arquivosNa06().find(item => !item.arquivo.classificado);
+    if (envio) modalAtual = { tipo: "triagem", clienteId: envio.cliente.id, arqId: envio.arquivo.id };
+  }
+
   S.subscribe(render);
   render();
 })();
